@@ -1,167 +1,106 @@
-![Smriti Mahajan — software portfolio: business automation, document intelligence and data quality](assets/profile-banner.png)
+<h1 align="center">Smriti Mahajan</h1>
 
-# Smriti Mahajan
+<p align="center"><strong>Software Development · Artificial Intelligence · Web Applications · Data & Automation · DevOps</strong></p>
 
-I build software around a practical question: **how can teams make routine work easier to verify, not merely easier to automate?** My portfolio spans full-stack applications, local document search, data quality, business-rule simulation, and automation evidence.
+<p align="center"><a href="https://smriti2303.github.io/smriti-portfolio/"><strong>Interactive portfolio</strong></a> · <a href="https://smriti2303.github.io/smriti-portfolio/#all">23 project experiences</a> · <a href="https://www.linkedin.com/in/smriti-mahajan-a22315256/">LinkedIn</a> · <a href="https://github.com/Smriti2303?tab=repositories">Repositories</a></p>
 
-[**Interactive portfolio and 23 project links**](https://smriti2303.github.io/smriti-portfolio/) · [Browse all demos](https://smriti2303.github.io/smriti-portfolio/#all) · [LinkedIn](https://www.linkedin.com/in/smriti-mahajan-a22315256/) · [Project repositories](https://github.com/Smriti2303?tab=repositories)
+I build and experiment across the software stack, from computer vision and local document retrieval to web applications, relational databases, data validation, REST APIs, containerization and algorithms. My work combines practical user interfaces with reproducible engineering.
 
-## Launch the working browser editions
+## Selected work across disciplines
 
-| Project | Demo | Source |
-| --- | --- | --- |
-| PolicyDesk | [Open live demo](https://smriti2303.github.io/PolicyDesk/) | [Repository](https://github.com/Smriti2303/PolicyDesk) |
-| SheetGate | [Open live demo](https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/) | [Repository](https://github.com/Smriti2303/SheetGate) |
-| RuleShift | [Open live demo](https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/) | [Repository](https://github.com/Smriti2303/RuleShift) |
-| FlowWitness | [Open live demo](https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/) | [Repository](https://github.com/Smriti2303/FlowWitness) |
+| Area | Project | Technologies & concepts | Try it |
+| --- | --- | --- | --- |
+| Document AI & retrieval | [PolicyDesk](https://github.com/Smriti2303/PolicyDesk) | Python, FastAPI, source-grounded retrieval | [Live demo](https://smriti2303.github.io/PolicyDesk/) |
+| Computer vision | [Computer Vision Starter Kit](https://github.com/Smriti2303/DS-vision-project) | YOLO, OpenCV, object detection evidence | [Evidence viewer](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision) |
+| Data quality & business automation | [SheetGate](https://github.com/Smriti2303/SheetGate) | CSV/XLSX validation, reconciliation, rules | [Live browser edition](https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/) |
+| Database-backed business systems | [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) | PHP, Oracle, asset lifecycle | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) |
+| Full-stack & web interfaces | [E-commerce](https://github.com/Smriti2303/E-commerce-project) | HTML, CSS, JavaScript, cart workflows | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop) |
+| Navigation & problem solving | [Metro Navigation](https://github.com/Smriti2303/Metro-Navigation-Application) | Python, Streamlit, graph-based routes | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=metro) |
+| DevOps & API engineering | [DevOps FastAPI](https://github.com/Smriti2303/Devops) | FastAPI, Docker, sample routes | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=devops) |
+| Algorithms & software testing | [LeetCode / DSA](https://github.com/Smriti2303/leetcode-dsa) | Java, C++, data structures and algorithms | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=dsa) |
 
-The three new browser editions perform local calculations on synthetic or selected CSV/TXT/JSON inputs. Full Python applications provide additional file formats, persistence and backend features.
-
-[![Portfolio test workflow](https://github.com/Smriti2303/smriti-portfolio/actions/workflows/portfolio-tests.yml/badge.svg)](https://github.com/Smriti2303/smriti-portfolio/actions/workflows/portfolio-tests.yml)
-
-## Featured work
-
-### [PolicyDesk](https://github.com/Smriti2303/PolicyDesk) — Document intelligence
-
-Search policies, inspect supporting passages, and open source pages with citations. The full local application adds document uploads, indexing, account-scoped search, and optional model integration.
-
-[**Open live browser demo**](https://smriti2303.github.io/PolicyDesk/) · [Architecture](https://github.com/Smriti2303/PolicyDesk/blob/main/docs/architecture.md)
-
-[![PolicyDesk interface with fictional policy sources and answer evidence](https://raw.githubusercontent.com/Smriti2303/PolicyDesk/main/docs/images/policydesk-overview.png)](https://github.com/Smriti2303/PolicyDesk)
-
-### Business automation collection
-
-Four complementary projects explore different parts of trustworthy operational workflows. Each is independently runnable; they are not presented as a connected production system.
-
-| Project | Business problem | Evidence |
-| --- | --- | --- |
-| [PolicyDesk](https://github.com/Smriti2303/PolicyDesk) | Finding answers in long policy documents | Page-level citation and source inspection |
-| [SheetGate](https://github.com/Smriti2303/SheetGate) | Defective spreadsheet imports | Rule failures, numeric reconciliation, reviewed exports |
-| [RuleShift](https://github.com/Smriti2303/RuleShift) | Unclear effects of policy changes | Before/after replay, source mapping, dependency review |
-| [FlowWitness](https://github.com/Smriti2303/FlowWitness) | Automation success messages without enough evidence | Missing/duplicate ID detection, timeline and hash checks |
+## Visual project evidence
 
 <table>
 <tr>
-<td width="50%">
-<a href="https://github.com/Smriti2303/SheetGate"><img src="https://raw.githubusercontent.com/Smriti2303/SheetGate/main/docs/screenshots/overview.png" alt="SheetGate dashboard with 32 input records, 25 accepted and 7 rejected"></a>
-<p><strong><a href="https://github.com/Smriti2303/SheetGate">SheetGate</a></strong> · Spreadsheet preflight</p>
-<a href="https://github.com/Smriti2303/SheetGate/actions/workflows/tests.yml"><img src="https://github.com/Smriti2303/SheetGate/actions/workflows/tests.yml/badge.svg" alt="SheetGate automated tests"></a>
-</td>
-<td width="50%">
-<a href="https://github.com/Smriti2303/RuleShift"><img src="https://raw.githubusercontent.com/Smriti2303/RuleShift/main/docs/screenshots/overview.png" alt="RuleShift dashboard comparing approval thresholds and showing seven changed decisions"></a>
-<p><strong><a href="https://github.com/Smriti2303/RuleShift">RuleShift</a></strong> · Policy impact replay</p>
-<a href="https://github.com/Smriti2303/RuleShift/actions/workflows/tests.yml"><img src="https://github.com/Smriti2303/RuleShift/actions/workflows/tests.yml/badge.svg" alt="RuleShift automated tests"></a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://github.com/Smriti2303/FlowWitness"><img src="https://raw.githubusercontent.com/Smriti2303/FlowWitness/main/docs/screenshots/overview.png" alt="FlowWitness dashboard showing 27 verified IDs out of 30 source records and reconciliation exceptions"></a>
-<p><strong><a href="https://github.com/Smriti2303/FlowWitness">FlowWitness</a></strong> · Automation evidence</p>
-<a href="https://github.com/Smriti2303/FlowWitness/actions/workflows/tests.yml"><img src="https://github.com/Smriti2303/FlowWitness/actions/workflows/tests.yml/badge.svg" alt="FlowWitness automated tests"></a>
-</td>
-<td width="50%">
-<h3>Explore the evidence</h3>
-<p>The three new applications include Python APIs, responsive interfaces, fictional sample datasets, local run history, tests, and report exports.</p>
-<ul>
-<li><a href="https://github.com/Smriti2303/SheetGate/tree/main/docs/screenshots">SheetGate screen gallery</a></li>
-<li><a href="https://github.com/Smriti2303/RuleShift/tree/main/docs/screenshots">RuleShift screen gallery</a></li>
-<li><a href="https://github.com/Smriti2303/FlowWitness/tree/main/docs/screenshots">FlowWitness screen gallery</a></li>
-</ul>
-<p>Start with the individual project README files for installation and reproducible examples.</p>
-</td>
+<td width="33%"><a href="https://smriti2303.github.io/PolicyDesk/"><img alt="PolicyDesk document assistant interface" src="https://raw.githubusercontent.com/Smriti2303/PolicyDesk/main/docs/images/policydesk-overview.png"></a><p><strong>Document AI</strong> · PolicyDesk</p></td>
+<td width="33%"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision"><img alt="Existing public sample detection output" src="https://raw.githubusercontent.com/Smriti2303/DS-vision-project/main/sample_detection_output.jpg"></a><p><strong>Computer vision</strong> · Sample detection evidence</p></td>
+<td width="33%"><a href="https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/"><img alt="SheetGate data quality workspace" src="https://raw.githubusercontent.com/Smriti2303/SheetGate/main/docs/screenshots/overview.png"></a><p><strong>Data engineering</strong> · SheetGate</p></td>
 </tr>
 </table>
 
-## Measurable demo results
+## Complete project library
 
-![Computed demo results: SheetGate 25 accepted and 7 rejected of 32 rows; RuleShift 7 changed, 8 unchanged and 1 unverified of 16 requests; FlowWitness 27 unique matches of 30 source rows](assets/demo-evidence.png)
+Browse the source and try the appropriate browser experience for each public project. The original local applications, browser adaptations, simulations, evidence viewers and learning exercises are identified separately.
 
-These numbers are computed from synthetic inputs. They demonstrate the behavior of the applications, not savings, deployed customer usage or production accuracy. All 24 backend tests passed, and the automated browser capture workflows ran successfully for the three projects.
+### AI, document intelligence & computer vision
 
-## Technical skills demonstrated in projects
-
-| Area | Technologies and approaches | Example |
-| --- | --- | --- |
-| Backend & APIs | Python, FastAPI, REST, input validation | [SheetGate](https://github.com/Smriti2303/SheetGate) |
-| Frontend development | HTML, CSS, JavaScript, responsive dashboards | [RuleShift](https://github.com/Smriti2303/RuleShift) |
-| AI / local document retrieval | RAG, local LLM integration, Ollama, FAISS | [PDF Query Chatbot](https://github.com/Smriti2303/pdf-query-chatbot), [Offline PDF Chatbot](https://github.com/Smriti2303/offline-pdf-chatbot) |
-| Data & databases | SQLite, CSV/XLSX parsing, Oracle, reconciliation | [FlowWitness](https://github.com/Smriti2303/FlowWitness), [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) |
-| Delivery & testing | Docker configuration, GitHub Actions, unit tests, Playwright screenshot automation | [SheetGate CI](https://github.com/Smriti2303/SheetGate/actions), [Docker](https://github.com/Smriti2303/Docker) |
-
-I focus on clear interfaces, explicit business logic, reproducible demos, source-grounded answers, and evidence that can be inspected independently. I am particularly interested in projects involving data-heavy dashboards, document workflows, and business process automation.
-
-## Interactive project library
-
-Every public project is linked from the searchable [portfolio project library](https://smriti2303.github.io/smriti-portfolio/#all). Older projects use explicitly labeled browser adaptations, simulations, evidence viewers or related exercises, not claims of full backend deployment.
-
-<details>
-<summary><strong>Open all additional project demos</strong></summary>
-
-| Project | Available browser experience |
+| Project | Browser experience |
 | --- | --- |
-| [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) |
+| [PolicyDesk](https://github.com/Smriti2303/PolicyDesk) | [Live demo](https://smriti2303.github.io/PolicyDesk/) |
 | [PDF Query Chatbot](https://github.com/Smriti2303/pdf-query-chatbot) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=pdf) |
 | [Offline PDF Chatbot](https://github.com/Smriti2303/offline-pdf-chatbot) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=offline) |
 | [Tender Chatbot](https://github.com/Smriti2303/chatpdf-trial) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tender) |
 | [PDF Chatbot with Ollama](https://github.com/Smriti2303/PDF_chatbot-ollama-) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=ollama) |
 | [Computer Vision Starter Kit](https://github.com/Smriti2303/DS-vision-project) | [Evidence viewer](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision) |
+| [AI Trends 2025](https://github.com/Smriti2303/AITrends2025) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=trends) |
+
+### Data quality, operational automation & database systems
+
+| Project | Browser experience |
+| --- | --- |
+| [SheetGate](https://github.com/Smriti2303/SheetGate) | [Live browser edition](https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/) |
+| [RuleShift](https://github.com/Smriti2303/RuleShift) | [Live browser edition](https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/) |
+| [FlowWitness](https://github.com/Smriti2303/FlowWitness) | [Live browser edition](https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/) |
+| [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) |
+| [Python YAML Project](https://github.com/Smriti2303/Python-YAML-Project) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=yaml) |
+
+### Web applications & interactive experiences
+
+| Project | Browser experience |
+| --- | --- |
 | [Metro Navigation](https://github.com/Smriti2303/Metro-Navigation-Application) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=metro) |
 | [E-commerce](https://github.com/Smriti2303/E-commerce-project) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop) |
 | [HealthcareHub](https://github.com/Smriti2303/HealthcareHub) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=health) |
 | [Smiirestro](https://github.com/Smriti2303/Smiirestro) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant) |
 | [Explore Space](https://github.com/Smriti2303/explore-space-app) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=space) |
-| [AI Trends 2025](https://github.com/Smriti2303/AITrends2025) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=trends) |
-| [Python YAML Project](https://github.com/Smriti2303/Python-YAML-Project) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=yaml) |
+
+### APIs, infrastructure, testing & algorithms
+
+| Project | Browser experience |
+| --- | --- |
 | [DevOps FastAPI](https://github.com/Smriti2303/Devops) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=devops) |
-| [Test Automation](https://github.com/Smriti2303/test-automation-s) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tests) |
 | [Docker Experiments](https://github.com/Smriti2303/Docker) | [Interactive simulation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=docker) |
 | [Bakery Docker Project](https://github.com/Smriti2303/bakery-docker-project) | [Interactive simulation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=bakery) |
+| [Test Automation](https://github.com/Smriti2303/test-automation-s) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tests) |
 | [LeetCode / DSA](https://github.com/Smriti2303/leetcode-dsa) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=dsa) |
 | [FastAPI Learning](https://github.com/Smriti2303/Fast-API) | [Related exercise](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=fastapi) |
 
-</details>
+## Engineering and testing
 
-## More projects
+The independently runnable SheetGate, RuleShift and FlowWitness projects include Python APIs, responsive interfaces, synthetic datasets, tests and report exports. Their **24 backend tests** passed, and their sample browser screenshots were captured through automated workflows.
 
-<details>
-<summary><strong>Document search and local AI experiments</strong></summary>
-
-- [PDF Query Chatbot](https://github.com/Smriti2303/pdf-query-chatbot) — Streamlit, local retrieval, FAISS and document question answering.
-- [Offline PDF Chatbot](https://github.com/Smriti2303/offline-pdf-chatbot) — FastAPI, ChromaDB and Ollama experiment.
-- [PDF Chatbot with Ollama](https://github.com/Smriti2303/PDF_chatbot-ollama-)
-- [ChatPDF trial](https://github.com/Smriti2303/chatpdf-trial)
-- [AI Trends 2025](https://github.com/Smriti2303/AITrends2025)
-
-</details>
+[Portfolio browser test workflow](https://github.com/Smriti2303/smriti-portfolio/actions/workflows/portfolio-tests.yml) · [SheetGate CI](https://github.com/Smriti2303/SheetGate/actions) · [RuleShift CI](https://github.com/Smriti2303/RuleShift/actions) · [FlowWitness CI](https://github.com/Smriti2303/FlowWitness/actions)
 
 <details>
-<summary><strong>Business applications and web development</strong></summary>
+<summary>Computed data automation examples</summary>
 
-- [IT Asset Management System](https://github.com/Smriti2303/IT-Asset-Management-system) — asset lifecycle, categorization and complaint tracking; PHP and Oracle.
-- [Metro Navigation Application](https://github.com/Smriti2303/Metro-Navigation-Application) — Streamlit route and fare interface.
-- [E-commerce project](https://github.com/Smriti2303/E-commerce-project)
-- [HealthcareHub](https://github.com/Smriti2303/HealthcareHub)
-- [Smiirestro](https://github.com/Smriti2303/Smiirestro)
-- [Explore Space](https://github.com/Smriti2303/explore-space-app)
-- [Personal portfolio website](https://github.com/Smriti2303/smriti-portfolio)
+![Computed synthetic dataset results for SheetGate, RuleShift and FlowWitness](assets/demo-evidence.png)
+
+These are sample calculation outcomes, not claimed production savings or customer usage.
 
 </details>
 
-<details>
-<summary><strong>Developer tooling, automation and experiments</strong></summary>
+## Technical toolkit
 
-- [FastAPI](https://github.com/Smriti2303/Fast-API)
-- [DevOps](https://github.com/Smriti2303/Devops)
-- [Docker](https://github.com/Smriti2303/Docker)
-- [Python YAML project](https://github.com/Smriti2303/Python-YAML-Project)
-- [Test automation](https://github.com/Smriti2303/test-automation-s)
-- [Bakery Docker project](https://github.com/Smriti2303/bakery-docker-project)
-- [Computer vision starter kit](https://github.com/Smriti2303/DS-vision-project)
-- [LeetCode / DSA](https://github.com/Smriti2303/leetcode-dsa)
-
-</details>
+- **Languages:** Python, JavaScript, Java, C++, PHP, SQL
+- **AI and computer vision:** document retrieval, Ollama, FAISS, ChromaDB, YOLO, OpenCV
+- **Web and API development:** HTML, CSS, FastAPI, Streamlit, REST
+- **Data and storage:** Oracle, SQLite, CSV/XLSX, JSON, YAML
+- **Engineering:** Docker, GitHub Actions, Pytest, Playwright, algorithms and data structures
 
 ## Contact
 
-For software development, automation, dashboards and document intelligence collaborations, connect via [LinkedIn](https://www.linkedin.com/in/smriti-mahajan-a22315256/) or view the [portfolio website](https://smriti2303.github.io/smriti-portfolio).
+[Portfolio website](https://smriti2303.github.io/smriti-portfolio/) · [LinkedIn](https://www.linkedin.com/in/smriti-mahajan-a22315256/)
 
+Browser demonstrations use fictional data or publicly available sample artifacts. Local models and databases are not exposed through the static portfolio. No private repositories are included.
