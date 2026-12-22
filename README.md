@@ -4,7 +4,20 @@
 
 I build software around a practical question: **how can teams make routine work easier to verify, not merely easier to automate?** My portfolio spans full-stack applications, local document search, data quality, business-rule simulation, and automation evidence.
 
-[Portfolio website](https://smriti2303.github.io/smriti-portfolio) · [LinkedIn](https://www.linkedin.com/in/smriti-mahajan-a22315256/) · [Project repositories](https://github.com/Smriti2303?tab=repositories)
+[**Interactive portfolio and 23 project links**](https://smriti2303.github.io/smriti-portfolio/) · [Browse all demos](https://smriti2303.github.io/smriti-portfolio/#all) · [LinkedIn](https://www.linkedin.com/in/smriti-mahajan-a22315256/) · [Project repositories](https://github.com/Smriti2303?tab=repositories)
+
+## Launch the working browser editions
+
+| Project | Demo | Source |
+| --- | --- | --- |
+| PolicyDesk | [Open live demo](https://smriti2303.github.io/PolicyDesk/) | [Repository](https://github.com/Smriti2303/PolicyDesk) |
+| SheetGate | [Open live demo](https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/) | [Repository](https://github.com/Smriti2303/SheetGate) |
+| RuleShift | [Open live demo](https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/) | [Repository](https://github.com/Smriti2303/RuleShift) |
+| FlowWitness | [Open live demo](https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/) | [Repository](https://github.com/Smriti2303/FlowWitness) |
+
+The three new browser editions perform local calculations on synthetic or selected CSV/TXT/JSON inputs. Full Python applications provide additional file formats, persistence and backend features.
+
+[![Portfolio test workflow](https://github.com/Smriti2303/smriti-portfolio/actions/workflows/portfolio-tests.yml/badge.svg)](https://github.com/Smriti2303/smriti-portfolio/actions/workflows/portfolio-tests.yml)
 
 ## Featured work
 
@@ -76,6 +89,37 @@ These numbers are computed from synthetic inputs. They demonstrate the behavior 
 | Delivery & testing | Docker configuration, GitHub Actions, unit tests, Playwright screenshot automation | [SheetGate CI](https://github.com/Smriti2303/SheetGate/actions), [Docker](https://github.com/Smriti2303/Docker) |
 
 I focus on clear interfaces, explicit business logic, reproducible demos, source-grounded answers, and evidence that can be inspected independently. I am particularly interested in projects involving data-heavy dashboards, document workflows, and business process automation.
+
+## Interactive project library
+
+Every public project is linked from the searchable [portfolio project library](https://smriti2303.github.io/smriti-portfolio/#all). Older projects use explicitly labeled browser adaptations, simulations, evidence viewers or related exercises, not claims of full backend deployment.
+
+<details>
+<summary><strong>Open all additional project demos</strong></summary>
+
+| Project | Available browser experience |
+| --- | --- |
+| [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) |
+| [PDF Query Chatbot](https://github.com/Smriti2303/pdf-query-chatbot) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=pdf) |
+| [Offline PDF Chatbot](https://github.com/Smriti2303/offline-pdf-chatbot) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=offline) |
+| [Tender Chatbot](https://github.com/Smriti2303/chatpdf-trial) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tender) |
+| [PDF Chatbot with Ollama](https://github.com/Smriti2303/PDF_chatbot-ollama-) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=ollama) |
+| [Computer Vision Starter Kit](https://github.com/Smriti2303/DS-vision-project) | [Evidence viewer](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision) |
+| [Metro Navigation](https://github.com/Smriti2303/Metro-Navigation-Application) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=metro) |
+| [E-commerce](https://github.com/Smriti2303/E-commerce-project) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop) |
+| [HealthcareHub](https://github.com/Smriti2303/HealthcareHub) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=health) |
+| [Smiirestro](https://github.com/Smriti2303/Smiirestro) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant) |
+| [Explore Space](https://github.com/Smriti2303/explore-space-app) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=space) |
+| [AI Trends 2025](https://github.com/Smriti2303/AITrends2025) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=trends) |
+| [Python YAML Project](https://github.com/Smriti2303/Python-YAML-Project) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=yaml) |
+| [DevOps FastAPI](https://github.com/Smriti2303/Devops) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=devops) |
+| [Test Automation](https://github.com/Smriti2303/test-automation-s) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tests) |
+| [Docker Experiments](https://github.com/Smriti2303/Docker) | [Interactive simulation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=docker) |
+| [Bakery Docker Project](https://github.com/Smriti2303/bakery-docker-project) | [Interactive simulation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=bakery) |
+| [LeetCode / DSA](https://github.com/Smriti2303/leetcode-dsa) | [Interactive adaptation](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=dsa) |
+| [FastAPI Learning](https://github.com/Smriti2303/Fast-API) | [Related exercise](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=fastapi) |
+
+</details>
 
 ## More projects
 
