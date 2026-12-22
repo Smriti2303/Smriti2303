@@ -9,7 +9,28 @@ I build and experiment with practical software across the stack: from document i
 <tr><td align="center" width="33%"><strong>23</strong><br>Interactive projects</td><td align="center" width="33%"><strong>7</strong><br>Technical disciplines</td><td align="center" width="33%"><strong>19</strong><br>Tailored workbenches</td></tr>
 </table>
 
-## Watch the applications in action
+## Featured engineering projects
+
+Selected for technical complexity, practical relevance and breadth across AI, computer vision, data assurance and software infrastructure.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/PolicyDesk/"><img width="100%" alt="Cited document intelligence application preview" src="https://raw.githubusercontent.com/Smriti2303/PolicyDesk/main/docs/images/policydesk-overview.png"></a><p><strong><a href="https://github.com/Smriti2303/PolicyDesk">Cited document intelligence</a></strong></p><p>FastAPI · SQLite · local retrieval · access-scoped evidence</p><p>Find a policy answer and open the supporting document page.</p><p><a href="https://smriti2303.github.io/PolicyDesk/">Launch demo</a> · <a href="https://github.com/Smriti2303/PolicyDesk">Source code</a></p></td>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision"><img width="100%" alt="Computer vision engineering application preview" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/vision.jpg"></a><p><strong><a href="https://github.com/Smriti2303/DS-vision-project">Computer vision engineering</a></strong></p><p>YOLO · OpenCV · Python</p><p>Inspect detection evidence and calculate image-quality diagnostics; local code supports camera/video workflows.</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision">Launch demo</a> · <a href="https://github.com/Smriti2303/DS-vision-project">Source code</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/"><img width="100%" alt="Automation evidence & integrity application preview" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/flowwitness.jpg"></a><p><strong><a href="https://github.com/Smriti2303/FlowWitness">Automation evidence & integrity</a></strong></p><p>SHA-256 · reconciliation · FastAPI</p><p>Reconcile source/output IDs, inspect missing records and validate declared file hashes.</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/">Launch demo</a> · <a href="https://github.com/Smriti2303/FlowWitness">Source code</a></p></td>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/"><img width="100%" alt="Business-rule impact simulation application preview" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/ruleshift.jpg"></a><p><strong><a href="https://github.com/Smriti2303/RuleShift">Business-rule impact simulation</a></strong></p><p>Policy diff · rule replay · FastAPI</p><p>Compare policy versions and replay explicit decisions before a change goes live.</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/">Launch demo</a> · <a href="https://github.com/Smriti2303/RuleShift">Source code</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/"><img width="100%" alt="Data quality & reconciliation application preview" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/sheetgate.jpg"></a><p><strong><a href="https://github.com/Smriti2303/SheetGate">Data quality & reconciliation</a></strong></p><p>CSV/XLSX · validation · FastAPI</p><p>Detect data defects before import, reconcile totals and export review evidence.</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/">Launch demo</a> · <a href="https://github.com/Smriti2303/SheetGate">Source code</a></p></td>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=bakery"><img width="100%" alt="Containerized order operations application preview" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/bakery.jpg"></a><p><strong><a href="https://github.com/Smriti2303/bakery-docker-project">Containerized order operations</a></strong></p><p>Node.js · SQL · Docker</p><p>Explore stock-constrained fulfillment and inspect the containerized source project.</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=bakery">Launch demo</a> · <a href="https://github.com/Smriti2303/bakery-docker-project">Source code</a></p></td>
+</tr>
+</table>
+
+[Explore all repositories](https://github.com/Smriti2303?tab=repositories&sort=updated) · [Filter and compare the full portfolio](https://smriti2303.github.io/smriti-portfolio/#all)
+
+## Interactive product experiences
 
 <table>
 <tr>
@@ -19,27 +40,6 @@ I build and experiment with practical software across the stack: from document i
 </table>
 
 <p>Actual recorded browser interaction sequences. Click a preview to operate the application yourself. These are sample workflows, not production customer results.</p>
-
-## Explore different technical disciplines
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop"><img width="100%" alt="Photo-led commerce storefront" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/shop.jpg?v=20261222"></a><p><strong>E-commerce</strong> — Photo-led commerce storefront</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop">Live demo</a> · <a href="https://github.com/Smriti2303/E-commerce-project">Source code</a></p></td>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision"><img width="100%" alt="Image diagnostics and detection evidence" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/vision.jpg?v=20261222"></a><p><strong>Computer Vision Starter Kit</strong> — Image diagnostics and detection evidence</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=vision">Live demo</a> · <a href="https://github.com/Smriti2303/DS-vision-project">Source code</a></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=metro"><img width="100%" alt="Shortest-path route planner" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/metro.jpg?v=20261222"></a><p><strong>Metro Navigation</strong> — Shortest-path route planner</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=metro">Live demo</a> · <a href="https://github.com/Smriti2303/Metro-Navigation-Application">Source code</a></p></td>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=fastapi"><img width="100%" alt="REST API contract studio" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/fastapi.jpg?v=20261222"></a><p><strong>FastAPI Learning</strong> — REST API contract studio</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=fastapi">Live demo</a> · <a href="https://github.com/Smriti2303/Fast-API">Source code</a></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/"><img width="100%" alt="Spreadsheet validation" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/sheetgate.jpg?v=20261222"></a><p><strong>SheetGate</strong> — Spreadsheet validation</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/">Live demo</a> · <a href="https://github.com/Smriti2303/SheetGate">Source code</a></p></td>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/"><img width="100%" alt="Evidence and reconciliation" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/flowwitness.jpg?v=20261222"></a><p><strong>FlowWitness</strong> — Evidence and reconciliation</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/">Live demo</a> · <a href="https://github.com/Smriti2303/FlowWitness">Source code</a></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tender"><img width="100%" alt="Tender evidence retrieval" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/tender.jpg?v=20261222"></a><p><strong>Tender Chatbot</strong> — Tender evidence retrieval</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=tender">Live demo</a> · <a href="https://github.com/Smriti2303/chatpdf-trial">Source code</a></p></td>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=docker"><img width="100%" alt="Container configuration" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/docker.jpg?v=20261222"></a><p><strong>Docker Experiments</strong> — Container configuration</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=docker">Live demo</a> · <a href="https://github.com/Smriti2303/Docker">Source code</a></p></td>
-</tr>
-</table>
 
 ## Compare the engineering capabilities
 
