@@ -81,8 +81,8 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 
 | Project | Demonstrates | Demo |
 | --- | --- | --- |
-| [E-commerce](https://github.com/Smriti2303/E-commerce-project) | Catalog, cart and receipts | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop) |
-| [Smiirestro](https://github.com/Smriti2303/Smiirestro) | Photo-led menu, order and bill | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant) |
+| [E-commerce](https://github.com/Smriti2303/E-commerce-project) | Catalog, validated checkout, receipts and order history | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop) |
+| [Smiirestro](https://github.com/Smriti2303/Smiirestro) | Photo-led menu, dine-in/takeaway, discounts and receipts | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant) |
 | [HealthcareHub](https://github.com/Smriti2303/HealthcareHub) | Appointment workflow simulation | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=health) |
 | [AI Trends 2025](https://github.com/Smriti2303/AITrends2025) | Technology learning roadmap | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=trends) |
 
@@ -93,7 +93,7 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 | [SheetGate](https://github.com/Smriti2303/SheetGate) | Spreadsheet quality and reconciliation | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/sheetgate/) |
 | [RuleShift](https://github.com/Smriti2303/RuleShift) | Rule impact comparison | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/ruleshift/) |
 | [FlowWitness](https://github.com/Smriti2303/FlowWitness) | Automation evidence reconciliation | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/flowwitness/) |
-| [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) | Inventory, equipment lifecycle and event history | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) |
+| [IT Asset Management](https://github.com/Smriti2303/IT-Asset-Management-system) | CSV import with duplicate checks, equipment lifecycle and event exports | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets) |
 | [Python YAML Project](https://github.com/Smriti2303/Python-YAML-Project) | Schema validation and export | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=yaml) |
 
 ### APIs, DevOps & QA
@@ -125,6 +125,9 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 | Engineering | Docker, GitHub Actions, Pytest, Playwright, algorithms |
 
 ## Engineering evidence
+
+**Reproducible live QA (22 December 2026):** 23 of 23 scenarios passed at each of 320, 390 and 1366 CSS pixels in Chrome — 69 viewport/workflow checks. [Run the browser-based acceptance suite and export your own report](https://smriti2303.github.io/smriti-portfolio/qa/index.html). Tests use fictional data and verify the stated workflows, not physical-device, cross-browser or production-backend certification.
+
 
 - [Portfolio browser testing](https://github.com/Smriti2303/smriti-portfolio/actions/workflows/portfolio-tests.yml)
 - [All repositories](https://github.com/Smriti2303?tab=repositories)
