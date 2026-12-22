@@ -44,7 +44,7 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 
 ## Interactive product experiences
 
-**Customer applications:** [Smiirestro](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=restaurant) and [Forma & Field](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=shop) now feature multiple customer journeys — discovery, catalog, planning, favourites/compare, checkout, demo verification and order tracking. Both passed the six-storefront viewport suite in Chrome. [Reproduce the customer journey checks](https://smriti2303.github.io/smriti-portfolio/qa/customer.html). Payment and verification on public Pages are simulated; optional local provider adapters need approved test credentials.
+**Customer applications:** [Smiirestro](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=restaurant) and [Forma & Field](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=shop) now feature multiple customer journeys — discovery, catalog, planning, favourites/compare, checkout, demo verification and order tracking; Smiirestro adds fictional table reservations and Forma & Field adds a return-request simulator. Both passed the six-storefront viewport suite in Chrome. [Reproduce the customer journey checks](https://smriti2303.github.io/smriti-portfolio/qa/customer.html). Payment and verification on public Pages are simulated; optional local provider adapters need approved test credentials.
 
 <table>
 <tr>
@@ -53,7 +53,7 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 </tr>
 </table>
 
-<p>Actual recorded browser interaction sequences. Click a preview to operate the application yourself. These are sample workflows, not production customer results.</p>
+<p>These animations show the original technical workbench interactions. The current customer experiences are available through the linked demos above. These are sample workflows, not production customer results.</p>
 
 ## Compare the engineering capabilities
 
