@@ -1,9 +1,11 @@
 <h1 align="center">Smriti Mahajan</h1>
 
-<p align="center"><strong>Software developer · AI & computer vision · Product engineering · Automation</strong></p>
-<p align="center"><a href="https://smriti2303.github.io/smriti-portfolio/"><strong>Explore my interactive portfolio</strong></a> · <a href="https://smriti2303.github.io/smriti-portfolio/#compare">Compare projects</a> · <a href="https://www.linkedin.com/in/smriti-mahajan-a22315256/">LinkedIn</a></p>
+<p align="center"><strong>Executive – Data Analytics · Applied AI · Python & SQL · Software engineering</strong></p>
+<p align="center"><a href="https://smriti2303.github.io/smriti-portfolio/"><strong>Explore my interactive portfolio</strong></a> · <a href="https://smriti2303.github.io/smriti-portfolio/#compare">Compare projects</a> · <a href="https://www.linkedin.com/in/smriti-mahajan-a22315256/">LinkedIn</a> · <a href="https://smriti2303.github.io/smriti-portfolio/collaborate.html">Project collaboration</a></p>
 
-I build and experiment with practical software across the stack: from document intelligence and computer vision to operational applications, data automation, APIs and algorithms. My projects emphasize working controls, clear user journeys, source code and reproducible tests.
+I work in data analytics at DS Group and build practical software across Python, SQL, data automation, applied AI, backend APIs, computer vision and operational applications. My public projects emphasize clear user journeys, inspectable source code, reproducible tests and explicit limitations. I bring experience from DFCCIL, RAASA KARTS and BHEL internships alongside a B.Tech in Computer Science from UPES.
+
+**For engineering teams:** review selected work, implementation notes, tests and the full project library below. **For scoped project collaboration:** explore [example project scopes, proposed deliverables, acceptance criteria and a private brief builder](https://smriti2303.github.io/smriti-portfolio/collaborate.html). These are portfolio capabilities, not claims of completed client contracts.
 
 <table>
 <tr><td align="center" width="33%"><strong>23</strong><br>Interactive projects</td><td align="center" width="33%"><strong>7</strong><br>Technical disciplines</td><td align="center" width="33%"><strong>19</strong><br>Tailored workbenches</td></tr>
@@ -29,6 +31,16 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 </table>
 
 [Explore all repositories](https://github.com/Smriti2303?tab=repositories&sort=updated) · [Filter and compare the full portfolio](https://smriti2303.github.io/smriti-portfolio/#all)
+
+## Evidence from reproducible business scenarios
+
+| Scenario | Result from published fictional fixture | Evidence |
+| --- | --- | --- |
+| Spreadsheet validation | 25 of 32 records accepted, 7 rejected; numeric totals reconcile | [SheetGate fixture](https://github.com/Smriti2303/SheetGate/blob/main/docs/demo-results.json) |
+| Business-rule replay | 7 of 16 outcomes changed; 8 unchanged, 1 unverified | [RuleShift fixture](https://github.com/Smriti2303/RuleShift/blob/main/docs/demo-results.json) |
+| Automation reconciliation | 27 of 30 source records verified exactly; 4 findings | [FlowWitness fixture](https://github.com/Smriti2303/FlowWitness/blob/main/docs/demo-results.json) |
+
+[Read full engineering case studies and scope boundaries](https://smriti2303.github.io/smriti-portfolio/collaborate.html#cases). These examples use fictional data, not paid-client outcomes.
 
 ## Interactive product experiences
 
