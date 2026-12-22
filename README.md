@@ -44,9 +44,11 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 
 ## Interactive product experiences
 
+**Customer applications:** [Smiirestro](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=restaurant) and [Forma & Field](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=shop) now feature multiple customer journeys — discovery, catalog, planning, favourites/compare, checkout, demo verification and order tracking. Both passed the six-storefront viewport suite in Chrome. [Reproduce the customer journey checks](https://smriti2303.github.io/smriti-portfolio/qa/customer.html). Payment and verification on public Pages are simulated; optional local provider adapters need approved test credentials.
+
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant"><img width="100%" alt="Interactive restaurant ordering" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/restaurant-motion.gif?v=20261222"></a><p><strong>Smiirestro</strong> — Interactive restaurant ordering</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant">Live demo</a> · <a href="https://github.com/Smriti2303/Smiirestro">Source code</a></p></td>
+<td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=restaurant"><img width="100%" alt="Interactive restaurant ordering" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/restaurant-motion.gif?v=20261222"></a><p><strong>Smiirestro</strong> — Interactive restaurant ordering</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=restaurant">Live demo</a> · <a href="https://github.com/Smriti2303/Smiirestro">Source code</a></p></td>
 <td width="50%" valign="top"><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets"><img width="100%" alt="Equipment allocation and utilization" src="https://raw.githubusercontent.com/Smriti2303/smriti-portfolio/main/demos/lab/screenshots/assets-motion.gif?v=20261222"></a><p><strong>IT Asset Management</strong> — Equipment allocation and utilization</p><p><a href="https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=assets">Live demo</a> · <a href="https://github.com/Smriti2303/IT-Asset-Management-system">Source code</a></p></td>
 </tr>
 </table>
@@ -81,8 +83,8 @@ Selected for technical complexity, practical relevance and breadth across AI, co
 
 | Project | Demonstrates | Demo |
 | --- | --- | --- |
-| [E-commerce](https://github.com/Smriti2303/E-commerce-project) | Catalog, validated checkout, receipts and order history | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=shop) |
-| [Smiirestro](https://github.com/Smriti2303/Smiirestro) | Photo-led menu, dine-in/takeaway, discounts and receipts | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=restaurant) |
+| [E-commerce](https://github.com/Smriti2303/E-commerce-project) | Multi-page storefront, budget bundles, compare and checkout recovery | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=shop) |
+| [Smiirestro](https://github.com/Smriti2303/Smiirestro) | Multi-page restaurant, meal budgets, direct checkout and order tracking | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/customer/index.html?brand=restaurant) |
 | [HealthcareHub](https://github.com/Smriti2303/HealthcareHub) | Appointment workflow simulation | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=health) |
 | [AI Trends 2025](https://github.com/Smriti2303/AITrends2025) | Technology learning roadmap | [Launch](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=trends) |
 
